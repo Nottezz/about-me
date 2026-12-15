@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 480 440" fill="none">
+  <title>Ёлка из дорожек печатной платы</title>
+  <defs>
+    <path id="spark" d="M0-12 2-3 10 0 2 3 0 12-2 3-10 0-2-3Z" fill="#e6edf3"/>
+    <path id="snow" d="M0-5V5M-5 0H5" stroke="#8b949e" stroke-width="2"/>
+    <circle id="pin" r="5" fill="#0d1117" stroke="#39d353" stroke-width="3"/>
+    <circle id="lamp" r="5.5" fill="#e6edf3"/>
+    <circle id="led" r="5.5" fill="#39d353"/>
+    <g id="half" stroke="#39d353" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 64-70 134H-95M0 88-68 156H-82M0 112-105 217H-130M0 136-62 198H-76M0 160-106 266H-125L-148 289H-170M0 184-58 242H-69M0 208-81 289H-102M0 232-124 356H-174M0 256-75 331H-86M0 280-80 360H-108M0 304-56 360H-65M0 328-32 360" />
+      <path opacity=".36" d="M-26 66-68 108H-78M-62 166-92 196H-113M-79 216-105 242H-144M-102 313H-157M-148 334H-123L-104 315M-8 359V389H-100"/>
+    </g>
+    <g id="drift" fill="#8b949e">
+      <path d="M31 393h32v3H31zm53 0h95v3H84zm64 19h48v3h-48zm61 0h11v3h-11zm-151-35h9v3h-9zm43 0h11v3h-11z" opacity=".44"/>
+      <path d="M185 393h55v3h-55zm45 19h10v3h-10z" opacity=".8"/>
+    </g>
+  </defs>
+  <g opacity=".9">
+    <use xlink:href="#spark" transform="translate(97 91) scale(.8)"/>
+    <use xlink:href="#spark" transform="translate(389 156) scale(1.05)"/>
+    <use xlink:href="#spark" transform="translate(48 242) scale(.9)"/>
+    <use xlink:href="#spark" transform="translate(440 315) scale(.66)"/>
+    <use xlink:href="#spark" transform="translate(332 51) scale(.56)"/>
+    <use xlink:href="#snow" x="30" y="158"/><use xlink:href="#snow" x="154" y="41"/>
+    <use xlink:href="#snow" x="414" y="90"/><use xlink:href="#snow" x="417" y="223"/>
+    <use xlink:href="#snow" x="79" y="181"/><use xlink:href="#snow" x="28" y="345"/>
+    <g fill="#8b949e"><path d="M61 60h4v4h-4zM132 108h4v4h-4zM184 77h4v4h-4zM37 114h4v4h-4zM102 240h4v4h-4zM312 87h4v4h-4zM359 110h4v4h-4zM390 34h4v4h-4zM445 166h4v4h-4zM374 201h4v4h-4zM24 289h4v4h-4zM410 256h4v4h-4zM453 367h4v4h-4zM76 321h4v4h-4z"/></g>
+  </g>
+  <g transform="translate(240 0)">
+    <use xlink:href="#half"/><use xlink:href="#half" transform="scale(-1 1)"/>
+    <path d="M0 47V393" stroke="#39d353" stroke-width="4"/>
+    <path d="M0 3 5 25 19 16 11 30 33 35 11 40 19 54 5 46 0 67-5 46-19 54-11 40-33 35-11 30-19 16-5 25Z" fill="#e6edf3"/>
+    <path d="M0 24 11 35 0 46-11 35Z" fill="#39d353"/>
+    <use xlink:href="#led" x="-95" y="134"/><use xlink:href="#pin" x="95" y="134"/>
+    <use xlink:href="#lamp" x="-82" y="156"/><use xlink:href="#led" x="82" y="156"/>
+    <use xlink:href="#pin" x="-130" y="217"/><use xlink:href="#lamp" x="130" y="217"/>
+    <use xlink:href="#led" x="-76" y="198"/><use xlink:href="#pin" x="76" y="198"/>
+    <use xlink:href="#lamp" x="-170" y="289"/><use xlink:href="#led" x="170" y="289"/>
+    <use xlink:href="#pin" x="-69" y="242"/><use xlink:href="#lamp" x="69" y="242"/>
+    <use xlink:href="#led" x="-102" y="289"/><use xlink:href="#pin" x="102" y="289"/>
+    <use xlink:href="#pin" x="-174" y="356"/><use xlink:href="#lamp" x="174" y="356"/>
+    <use xlink:href="#lamp" x="-86" y="331"/><use xlink:href="#led" x="86" y="331"/>
+    <use xlink:href="#led" x="-108" y="360"/><use xlink:href="#pin" x="108" y="360"/>
+    <use xlink:href="#pin" x="-65" y="360"/><use xlink:href="#led" x="65" y="360"/>
+    <use xlink:href="#led" x="-32" y="360"/><use xlink:href="#lamp" x="32" y="360"/>
+  </g>
+  <use xlink:href="#drift"/><use xlink:href="#drift" transform="translate(480 0) scale(-1 1)"/>
+</svg>

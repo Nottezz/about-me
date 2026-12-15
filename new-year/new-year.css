@@ -1,0 +1,40 @@
+/* Компоненты сайта из новогодней дизайн-системы ny.dev. */
+.ny-season-only { display: none; }
+[data-ny-season="new-year"] {
+  --ny-fir: url("./tree.svg");
+  --ny-snow: url("./frost.svg");
+  --ny-night: var(--bg);
+  --ny-ice: var(--text);
+  --ny-lights: var(--accent);
+}
+[data-ny-season="new-year"] .ny-season-only { display: block; }
+[data-ny-season="new-year"] .ny-regular-only { display: none; }
+[data-ny-season="new-year"] .ny-fir {
+  display: block;
+  background: var(--ny-fir) center / contain no-repeat;
+  aspect-ratio: 480 / 440;
+  pointer-events: none;
+  user-select: none;
+}
+[data-ny-season="new-year"] .ny-frost {
+  position: relative;
+  isolation: isolate;
+}
+[data-ny-season="new-year"] .ny-frost::before {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+  inset: 0;
+  background: var(--ny-snow) center top / 100% auto no-repeat;
+}
+[data-ny-season="new-year"] .ny-winter-term {
+  display: grid;
+  padding: clamp(14px, 3vw, 26px);
+  justify-items: center;
+  font: 500 clamp(13px, 1.4vw, 17px)/1.6 var(--font-mono);
+  color: var(--ny-ice);
+}
+[data-ny-season="new-year"] .ny-winter-term .ny-fir { width: min(100%, 336px); }
+[data-ny-season="new-year"] .ny-winter-term .ny-t-accent { color: var(--ny-lights); }
+[data-ny-season="new-year"] .ny-winter-term .ny-t-cursor { animation: none; }
