@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 720" fill="#8b949e">
+  <defs>
+    <path id="star" d="M0-12 2-2 10 0 2 2 0 12-2 2-10 0-2-2Z" fill="#e6edf3"/>
+    <path id="fleck" d="M-1-5H1V-1H5V1H1V5H-1V1H-5V-1H-1Z"/>
+    <g id="cluster">
+      <use xlink:href="#star" x="48" y="146"/>
+      <use xlink:href="#fleck" x="250" y="81"/>
+      <use xlink:href="#fleck" x="108" y="307"/>
+      <use xlink:href="#star" x="404" y="215"/>
+      <use xlink:href="#fleck" x="504" y="171"/>
+      <path d="M163 165h4v4h-4zM390 103h4v4h-4zM540 46h4v4h-4zM47 48h4v4h-4zM310 269h4v4h-4zM437 81h4v4h-4zM18 248h4v4h-4z"/>
+    </g>
+  </defs>
+  <g opacity=".65"><use xlink:href="#cluster"/><use xlink:href="#cluster" transform="translate(1280 0) scale(-1 1)"/>
+  <use xlink:href="#cluster" transform="translate(0 720) scale(1 -1)"/><use xlink:href="#cluster" transform="translate(1280 720) scale(-1 -1)"/></g>
+</svg>
